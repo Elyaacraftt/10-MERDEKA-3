@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="memory-page">
+
+    <div class="top-bar">
+        <button onclick="window.location.href='index.html'">
+            ← Home
+        </button>
+    </div>
+
+    <h1>👥 About Us</h1>
+    <p class="description">
+        Every picture tells a story ❤️.
+    </p>
+
+    <div class="scrapbook">
+        <img src="images/scrapbook.png" alt="Our Memories">
+
+        <div class="hotspot foto1"
+    onclick="openPhoto('images/0.jpeg')">
+        </div>
+        <div class="hotspot foto2"
+     onclick="openPhoto('images/2.jpeg')">
+        </div>
+        <div class="hotspot foto3"
+     onclick="openPhoto('images/l.jpeg')">
+        </div>
+        <div class="hotspot foto4"
+     onclick="openPhoto('images/k.jpeg')">
+        </div>
+        <div class="hotspot foto5"
+        onclick="openPhoto('images/3.jpeg')">
+        </div>
+        <div class="hotspot foto6"
+        onclick="openPhoto('images/8.jpeg')">
+        </div>
+        <div class="hotspot foto7"
+        onclick="openPhoto('images/6.jpeg')">
+        </div>
+        <div class="hotspot foto8"
+        onclick="openPhoto('images/7.jpeg')">
+        </div>
+        <div class="hotspot foto9"
+        onclick="openPhoto('images/4.jpeg')">
+        </div>
+        <div class="hotspot foto10"
+        onclick="openPhoto('images/9.jpeg')">
+        </div>
+        <div class="hotspot foto11"
+        onclick="openPhoto('images/5.jpeg')">
+        </div>
+
+        <div class="hotspot music"
+     onclick="toggleMusic()">
+        </div>
+        <div class="music-text">
+    click me ♪
+    </div>
+
+    <div id="popup" class="popup" onclick="closePhoto()">
+
+    <span class="close" onclick="closePhoto()">&times;</span>
+
+    <img id="popupImg" onclick="event.stopPropagation()">
+
+</div>
+
+    <audio id="bgMusic" loop>
+    <source src="music/our-memory-song.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+
+function openPhoto(photo){
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popupImg").src = photo;
+}
+
+function closePhoto(){
+    document.getElementById("popup").style.display = "none";
+}
+
+const music = document.getElementById("bgMusic");
+
+function toggleMusic(){
+
+    if(music.paused){
+        music.play();
+    }else{
+        music.pause();
+    }
+ 
+}
+
+</script>
+
+
+</body>
+</html>

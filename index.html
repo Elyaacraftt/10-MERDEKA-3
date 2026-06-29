@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 MERDEKA 3</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro">
+
+    <h1>Welcome to our story...</h1>
+
+    <p>Every memory deserves a place.</p>
+
+</div>
+
+<div class="container">
+
+    <h1>10 MERDEKA 3</h1>
+
+    <p class="subtitle">
+        Let's take a look inside 10.3! 
+    </p>
+
+    <p class="description">
+        Here we are weaving memories together until now. 
+    </p>
+    
+<div class="menu">
+    <button onclick="location.href='memories.html'">
+        Explore Memories
+    </button>
+</div>
+
+</div>
+<script>
+
+setTimeout(function(){
+
+    document.querySelector("#intro p").style.opacity = "1";
+
+},3000);
+
+setTimeout(function(){
+
+    document.getElementById("intro").style.opacity = "0";
+
+    setTimeout(function(){
+
+        document.getElementById("intro").style.display = "none";
+
+    },1000);
+
+},6000);
+
+</script>
+
+</body>
+</html>
